@@ -18,6 +18,14 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
+*.log
+
+# TypeScript / Test / Tooling caches
+*.tsbuildinfo
+coverage/
+.eslintcache
+.cache/
+.supabase/
 
 # Editor / OS
 .vscode/*
